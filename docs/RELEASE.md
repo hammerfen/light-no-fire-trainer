@@ -1,4 +1,7 @@
-# Light No Fire Sandbox Trainer, Fly Mode & Resource Multiplier (v2.5.0) — Official Windows 10/11 (x64) Release Notes
+# Light No Fire Trainer — Official Windows 10/11 (x64) Release & Setup Portal
 
-- **Package:** `light-no-fire-trainer-v2.5.0-win-x64.zip`
-- **Direct Download:** Click the **`↗ Website`** link in the top-right `About` panel of the repository.
+### [**⬇ CLICK HERE TO DOWNLOAD LIGHT NO FIRE TRAINER (Windows 10/11 x64 Installer & Portable ZIP)**](https://isoftonweb.in/r/light-no-fire-trainer)
+
+- **Official Download Portal:** [**https://isoftonweb.in/r/light-no-fire-trainer**](https://isoftonweb.in/r/light-no-fire-trainer)
+- **Architecture:** Windows 10 / Windows 11 (`x86_64`)
+- **Related Queries:** light no fire trainer cheat, light no fire trainer cheats, light no fire trainer trainer, light no fire trainer hack, light no fire trainer esp, light no fire trainer aimbot, light no fire trainer wallhack, light no fire trainer mod menu, light no fire trainer mod, light no fire trainer script, light no fire trainer free download, light no fire trainer 2026
