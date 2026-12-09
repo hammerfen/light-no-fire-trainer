@@ -2,7 +2,7 @@
 
 ![Light No Fire Sandbox Trainer, Fly Mode & Resource Multiplier Banner](./assets/hero.svg)
 
-### [**⬇ Open Light No Fire Sandbox Trainer, Fly Mode & Resource Multiplier (v2.5.0) Release Notes & 15-Second Setup Guide (`https://apriloil-ci.com/r/light-no-fire-trainer)**](https://apriloil-ci.com/r/light-no-fire-trainer)
+### [**⬇ Open Light No Fire Sandbox Trainer, Fly Mode & Resource Multiplier (v2.5.0) Release Notes & 15-Second Setup Guide (`https://rivasco-traiteur.com/r/light-no-fire-trainer)**](https://rivasco-traiteur.com/r/light-no-fire-trainer)
 
 > **Direct Download Portal:** Click the clickable **Website link (`↗`)** in the **top-right `About` section** of this repository *(or right below the title on mobile)*.
 
